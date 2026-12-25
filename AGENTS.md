@@ -25,7 +25,7 @@ Audit log API in one Catalyst Advanced I/O function (Node.js, stack `node24`) wi
 - An insert into a unique column is the claim: everyone but one gets `DUPLICATE_VALUE`. A conditional UPDATE is not a lock.
 - The SDK repeats writes after a socket error, so `DUPLICATE_VALUE` can mean our own row. `append()` looks for the `event_id` before each try.
 - SDK errors are often plain objects. Log only `code` and `message`: other fields can hold request headers with tokens.
-- ZCQL returns rows as `{ TableName: {...} }`, numbers as strings, at most 300 rows by default, and takes at most five conditions by default.
+- ZCQL returns rows as `{ TableName: {...} }`, with numbers as strings. By default, a query returns at most 300 rows and takes at most five conditions.
 - `=` in ZCQL ignores upper and lower case. A unique column does not.
 - ROWID order is not insertion order. Sort by `seq`.
 - In `catalyst.json` the key for the functions folder is `source`.
