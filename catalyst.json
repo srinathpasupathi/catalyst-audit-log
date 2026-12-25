@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["audit_log"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

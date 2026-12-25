@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "audit_log",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "WRITE_KEY_HASH": "replace-with-sha256-of-the-write-key",
+      "READ_KEY_HASH": "replace-with-sha256-of-the-read-key"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

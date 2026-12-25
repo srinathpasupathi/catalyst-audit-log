@@ -1,0 +1,13 @@
+{
+  "name": "catalyst-audit-log",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/audit_log",
+    "test": "node --test test/*.test.js",
+    "new-key": "node scripts/new-key.js",
+    "checkpoint": "node scripts/checkpoint.js"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+REPO.json
+# Holds the hashes of your keys
+functions/audit_log/catalyst-config.json
