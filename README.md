@@ -210,6 +210,10 @@ The export has everything. The hash is SHA-256, in lower case hex, of this JSON 
 - You need to log every read or every request of a busy system. One chain is made for important events, not for access logs.
 - You must be able to delete the data of one person from the log.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
